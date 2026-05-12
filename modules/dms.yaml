@@ -1,0 +1,7 @@
+# Noctalia Shell and display manager
+description: Noctalia Shell with ly
+
+packages:
+  - noctalia-shell
+  - quickshell
+  - ly

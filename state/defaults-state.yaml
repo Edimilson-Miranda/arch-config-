@@ -1,0 +1,11 @@
+last_updated: 2026-04-29T23:19:59.755342863Z
+scope: system
+apps:
+  terminal: kitty
+  image_viewer: brave-browser
+  pdf_viewer: brave-browser
+  file_manager: nemo
+  audio_player: mpv
+  browser: brave-browser
+  video_player: mpv
+custom_mime_types: {}

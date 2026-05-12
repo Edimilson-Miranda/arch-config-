@@ -1,0 +1,64 @@
+host: cachyos-X84
+description: BD-Configs desktop with DankMaterialShell
+import: []
+enabled_modules:
+- base
+- themes
+- dms
+- apps
+- niri
+- declared-packages
+packages: []
+exclude: []
+additional_packages: []
+flatpak_scope: user
+auto_prune: true
+module_processing: sequential
+strict_package_order: false
+config_backups:
+  enabled: true
+  max_backups: 5
+system_backups:
+  enabled: true
+  backup_on_sync: true
+  backup_on_update: true
+  tool: snapper
+  snapper_config: root
+  max_backups: 5
+services:
+  enabled: []
+  disabled: []
+  scope: system
+enabled_service_profiles: []
+update_hooks:
+  pre_update: null
+  post_update: null
+  behavior: ask
+  devel: false
+  run_as_user: false
+default_apps:
+  scope: system
+  browser: brave-browser
+  text_editor: null
+  file_manager: nemo
+  terminal: kitty
+  video_player: mpv
+  audio_player: mpv
+  image_viewer: brave-browser
+  pdf_viewer: brave-browser
+  mime_types: {}
+theming:
+  scope: user
+  cursor: null
+  icons: null
+  theme: null
+  dark_or_light: null
+  font: null
+  gtk: null
+  qt: null
+  env_vars: {}
+editor: neovim
+package_manager: null
+aur_helper: paru
+sync_sudo: false
+auto_commit: false
